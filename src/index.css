@@ -11,3 +11,8 @@
   font-size: 20px;
   font-weight: 700;
 }
+.flexBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

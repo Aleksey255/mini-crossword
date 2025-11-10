@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-// import { InitialGrid } from '../components/GridComponent/InitialGrid'
 import type { CellPosition } from '../types/types'
 import { CrosswordContext } from '../contexts/CrosswordContext'
 

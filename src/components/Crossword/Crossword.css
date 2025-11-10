@@ -56,3 +56,12 @@
   font-size: 20px;
   cursor: pointer;
 }
+.flexBox {
+  display: flex;
+}
+p {
+  margin-bottom: 35px;
+}
+p:last-child {
+  margin-bottom: 0;
+}

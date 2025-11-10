@@ -25,8 +25,8 @@ export const SelectSizeCrossword = () => {
           onChange={handleChange}
         >
           <MenuItem value={4}>4x4</MenuItem>
+          <MenuItem value={5}>5x5</MenuItem>
           <MenuItem value={6}>6x6</MenuItem>
-          <MenuItem value={8}>8x8</MenuItem>
         </Select>
       </FormControl>
     </Box>
